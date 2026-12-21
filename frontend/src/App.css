@@ -1,0 +1,360 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f8fc;
+  color: #172b4d;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 22px 8%;
+  background: white;
+}
+
+nav h2 {
+  color: #087e8b;
+  font-size: 25px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #172b4d;
+  margin-right: 25px;
+}
+
+button {
+  background: #087e8b;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #065e68;
+}
+
+section {
+  padding: 55px 8%;
+}
+
+#home {
+  background: #e3f5f7;
+  padding-top: 90px;
+  padding-bottom: 90px;
+}
+
+#home h1 {
+  font-size: 45px;
+  margin-bottom: 20px;
+}
+
+#home p {
+  font-size: 18px;
+  line-height: 1.7;
+  max-width: 600px;
+  margin-bottom: 25px;
+}
+
+#home button {
+  margin-right: 12px;
+}
+
+section h2 {
+  margin-bottom: 25px;
+}
+
+section h3 {
+  font-size: 30px;
+  color: #087e8b;
+  margin-bottom: 10px;
+}
+
+section>div {
+  display: inline-block;
+  background: white;
+  padding: 25px;
+  margin: 10px;
+  min-width: 190px;
+  border-radius: 12px;
+  box-shadow: 0 3px 15px rgba(0, 0, 0, 0.06);
+}
+
+#reports>div {
+  display: inline-block;
+  vertical-align: top;
+  background: white;
+  padding: 25px;
+  margin: 10px;
+  width: 280px;
+  border-radius: 12px;
+  box-shadow: 0 3px 15px rgba(0, 0, 0, 0.06);
+}
+
+#reports>div h3 {
+  font-size: 20px;
+  margin-bottom: 15px;
+}
+
+#reports>div p {
+  margin-top: 12px;
+  line-height: 1.5;
+}
+
+#report-form {
+  background: white;
+  margin: 30px 8%;
+  padding: 35px;
+  border-radius: 15px;
+  box-shadow: 0 3px 15px rgba(0, 0, 0, 0.06);
+}
+
+#report-form h2 {
+  color: #087e8b;
+}
+
+#report-form input,
+#report-form textarea,
+#report-form select {
+  width: 100%;
+  max-width: 500px;
+  padding: 12px;
+  border: 1px solid #d5dce5;
+  border-radius: 7px;
+  font-size: 15px;
+}
+
+#report-form textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+#report-form label {
+  display: inline-block;
+  margin-bottom: 8px;
+}
+
+#reports button {
+  display: block;
+  margin-top: 15px;
+  background: #dc3545;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+#reports button:hover {
+  background: #b02a37;
+}
+
+.map-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+  background: white;
+  padding: 18px;
+  margin-top: 15px;
+  border-radius: 10px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+}
+
+.map-legend span {
+  font-size: 14px;
+  font-weight: bold;
+}
+
+#reports>div {
+  background: white;
+  padding: 20px;
+  margin: 20px 0;
+  border-radius: 12px;
+  border: 1px solid #ddd;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+#reports>div h3 {
+  color: #1e3a8a;
+  margin-bottom: 10px;
+}
+
+#reports>div p {
+  margin: 8px 0;
+  color: #444;
+}
+
+.status-badge {
+  display: inline-block;
+  padding: 5px 12px;
+  margin-left: 8px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.status-badge.open {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.status-badge.blocked {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.status-badge.caution {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.status-badge.unknown {
+  background: #e5e7eb;
+  color: #374151;
+}
+
+.severity-badge {
+  display: inline-block;
+  padding: 5px 12px;
+  margin-left: 8px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.severity-badge.low {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.severity-badge.medium {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.severity-badge.high {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+#reports {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+#reports>div {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+#dashboard {
+  padding: 25px;
+}
+
+#dashboard>div {
+  display: inline-block;
+  width: 180px;
+  min-height: 110px;
+  margin: 10px;
+  padding: 20px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+  text-align: center;
+  box-sizing: border-box;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+cursor: pointer;
+}
+#dashboard > div:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
+}
+
+#dashboard>div h3 {
+  font-size: 28px;
+  color: #1e40af;
+  margin-bottom: 8px;
+}
+
+#dashboard>div p {
+  color: #555;
+  font-weight: 600;
+}
+
+#home p {
+  display: block;
+  width: 100%;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+  line-height: 1.6;
+}
+/* FloodWatch Map Styling */
+
+.leaflet-container {
+  height: 450px;
+  width: 100%;
+  border-radius: 15px;
+  border: 2px solid #dce8ef;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  z-index: 1;
+}
+
+.leaflet-popup-content-wrapper {
+  border-radius: 10px;
+}
+
+.leaflet-popup-content {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  color: #172b4d;
+}
+
+.leaflet-popup-content h3 {
+  font-size: 18px;
+  color: #087e8b;
+}
+@media (max-width: 768px) {
+  nav {
+    flex-direction: column;
+    gap: 15px;
+    padding: 20px;
+  }
+
+  nav a {
+    margin: 5px;
+  }
+
+  section {
+    padding: 30px 5%;
+  }
+
+  #home h1 {
+    font-size: 30px;
+  }
+
+  #report-form {
+    margin: 20px 5%;
+    padding: 20px;
+  }
+
+  #dashboard > div {
+    width: calc(50% - 20px);
+    margin: 8px;
+  }
+
+  .map-legend {
+    gap: 12px;
+  }
+}

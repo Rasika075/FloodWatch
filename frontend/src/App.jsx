@@ -11,7 +11,7 @@ import {
 
 import 'leaflet/dist/leaflet.css';
 import './App.css';
-
+const API_BASE_URL = import.meta.env.VITE_API_BASE_URL || 'http://localhost:8080';
 function MapUpdater({ center }) {
   const map = useMap();
 
@@ -51,7 +51,7 @@ function App() {
   const [locationNames, setLocationNames] = useState({});
 
   useEffect(() => {
-    fetch('http://localhost:8080/api/incidents')
+    fetch(`${API_BASE_URL}/api/incidents`)
       .then((response) => {
         if (!response.ok) {
           throw new Error('Unable to fetch reports');
@@ -253,7 +253,7 @@ useEffect(() => {
     if (editingId !== null) {
       try {
         const response = await fetch(
-          `http://localhost:8080/api/incidents/${editingId}`,
+          `${API_BASE_URL}/api/incidents/${editingId}`,
           {
             method: 'PUT',
             headers: {
@@ -309,7 +309,7 @@ useEffect(() => {
 
     try {
       const response = await fetch(
-        'http://localhost:8080/api/incidents',
+        `${API_BASE_URL}/api/incidents`,
         {
           method: 'POST',
           headers: {
@@ -364,7 +364,7 @@ useEffect(() => {
 
     try {
       const response = await fetch(
-        `http://localhost:8080/api/incidents/${id}`,
+        `${API_BASE_URL}/api/incidents/${id}`,
         {
           method: 'DELETE'
         }

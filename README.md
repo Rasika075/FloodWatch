@@ -11,6 +11,14 @@ The platform allows users to submit reports, track reported incidents, and under
 - **Backend API:** https://floodwatch-backend-nnhg.onrender.com/api/incidents
 - **GitHub Repository:** https://github.com/Rasika075/FloodWatch
 
+## Project Screenshots
+
+### Home Page
+![FloodWatch Home Page](frontend/public/screenshots/home.png)
+
+### Interactive Map
+![FloodWatch Map](frontend/public/screenshots/map.png)
+
 ## Features
 
 - Report waterlogging incidents with title and description.

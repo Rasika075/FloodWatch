@@ -135,9 +135,11 @@ useEffect(() => {
   };
 }, [incidents, locationNames]);
   const getTimeAgo = (date) => {
-    const seconds = Math.floor(
-      (new Date() - new Date(date)) / 1000
-    );
+    const timestamp = date.endsWith('Z') ? date : `${date}Z`;
+
+const seconds = Math.floor(
+  (new Date() - new Date(timestamp)) / 1000
+);
 
     if (seconds < 60) return 'Just now';
 
